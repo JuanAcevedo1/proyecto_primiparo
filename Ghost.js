@@ -4,3 +4,4 @@ let result = num1 + num2;
 console.log("el resultado de la suma es; " + result);
 
 
+document. write("el resukltado de la suma es "+ result);
